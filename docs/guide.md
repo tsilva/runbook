@@ -89,7 +89,7 @@ runbook input.ipynb --image python:3.11 --pip-package pandas --apt-package git
 Runbook requires `certifi>=2026.10.19` to exclude the compromised emSign trust
 chain described in [GHSA-6q48-6c7w-9gw2](https://github.com/advisories/GHSA-6q48-6c7w-9gw2).
 The requirement applies to both pip and uv installations. Keep `uv.lock` current
-and preserve the seven-day release-age delay when updating dependencies.
+and preserve the 24-hour release-age delay when updating dependencies.
 
 Runbook also requires `aiohttp>=3.14.4` and `tornado>=6.6` for the patched HTTP
 handling in those libraries. Tornado 6.6 requires Python 3.11 or newer, so Python

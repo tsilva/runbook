@@ -60,7 +60,7 @@ warn_unused_ignores = true
 check_untyped_defs = true
 
 [tool.uv]
-exclude-newer = "7 days"
+exclude-newer = "24 hours"
 constraint-dependencies = [
   "mistralai!=2.4.6",
   "guardrails-ai!=0.10.1",
