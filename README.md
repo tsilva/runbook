@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tsilva/runbook/main/logo.png" alt="Runbook logo" width="520" />
+  <img src="https://raw.githubusercontent.com/tsilva/runbook/main/logo.png" alt="Runbook logo" width="280" />
   <br />
   <!-- repo-tagline:start -->
   <strong>📓 Execute notebooks on remote Modal compute 📓</strong>
