@@ -680,7 +680,7 @@ def test_modal_image_includes_build_toolchain():
     assert ("apt_install", ("build-essential", "ffmpeg")) in image.calls
     assert (
         "pip_install",
-        ("nbformat", "nbclient", "ipykernel", "tornado>=6.6", "torch"),
+        ("nbformat", "nbclient", "ipykernel", "tornado>=6.6.1", "torch"),
         {
             "index_url": "https://example.test/simple",
             "extra_index_url": ["https://extra.example.test/simple"],
@@ -733,7 +733,7 @@ def test_modal_image_includes_jupyterlab_for_server_mode():
 
     assert (
         "pip_install",
-        ("nbformat", "nbclient", "ipykernel", "tornado>=6.6", "jupyterlab", "pandas"),
+        ("nbformat", "nbclient", "ipykernel", "tornado>=6.6.1", "jupyterlab", "pandas"),
         {},
     ) in image.calls
 
@@ -774,7 +774,7 @@ def test_modal_image_keeps_security_floor_with_conflicting_notebook_pin(registry
     )
 
     assert result is image
-    assert "tornado>=6.6" in image.packages
+    assert "tornado>=6.6.1" in image.packages
     assert "tornado==6.5.10" in image.packages
     assert ("jupyterlab" in image.packages) is serve
 

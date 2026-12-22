@@ -91,7 +91,7 @@ chain described in [GHSA-6q48-6c7w-9gw2](https://github.com/advisories/GHSA-6q48
 The requirement applies to both pip and uv installations. Keep `uv.lock` current
 and preserve the 24-hour release-age delay when updating dependencies.
 
-Runbook also requires `aiohttp>=3.14.4` and `tornado>=6.6` for the patched HTTP
+Runbook also requires `aiohttp>=3.14.4` and `tornado>=6.6.1` for the patched HTTP
 handling in those libraries. Tornado 6.6 requires Python 3.11 or newer, so Python
 3.10 is no longer supported. Generated Modal notebook images enforce the Tornado
 minimum for both execution and JupyterLab. Custom registry images must provide

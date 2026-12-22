@@ -376,7 +376,7 @@ def _build_image(
             "nbformat",
             "nbclient",
             "ipykernel",
-            "tornado>=6.6",
+            "tornado>=6.6.1",
             *jupyter_packages,
             *(pip_packages or []),
         ]
